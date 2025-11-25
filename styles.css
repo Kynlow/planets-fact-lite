@@ -1,0 +1,183 @@
+body {
+	background-color: #070724;
+	display: flex;
+	font-family: "Antonio";
+	color: white;
+	flex-direction: column;
+}
+* {
+	margin: 0px;
+}
+header {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	position: sticky;
+	top: 0px;
+	width: 100%;
+}
+main {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	align-items: center;
+	padding: 30px 0px;
+}
+h2 {
+	padding: 20px 30px 0px;
+}
+.planet-group {
+	border-top: solid rgba(151, 151, 151, 0.151) 2px;
+	border-bottom: solid rgba(151, 151, 151, 0.151) 2px;
+	display: flex;
+	justify-content: space-evenly;
+	width: 100%;
+}
+.header-p {
+	font-family: "League Spartan";
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 3.5px;
+	line-height: 50px;
+	color: rgba(190, 190, 190, 0.6);
+	background: transparent;
+	border: 0px;
+}
+.header-p:focus {
+	color: white;
+	border-bottom: solid 4px #cd5120;
+}
+.saturn-img {
+	display: flex;
+	justify-self: center;
+	width: 50%;
+}
+.saturn-img img {
+	width: 100%;
+}
+h1 {
+	font-weight: 400;
+	font-size: 40px;
+}
+.info {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	text-align: center;
+	padding: 0px 30px;
+}
+.article-p {
+	font-size: 11px;
+	font-weight: 400;
+	font-family: "League Spartan";
+	color: #c4c4c4;
+	line-height: 20px;
+}
+.lien-wiki {
+	display: flex;
+	padding: 20px 0px;
+	gap: 10px;
+}
+.lien-wiki p {
+	font-family: "League Spartan";
+	font-size: 12px;
+	color: #c4c4c4;
+}
+.wiki {
+	font-weight: 700;
+	text-decoration: underline;
+	color: white;
+}
+.stats {
+	display: grid;
+	grid-template-areas:
+		"a b"
+		"c d";
+	width: 70%;
+	gap: 5%;
+}
+.template-carre {
+	padding: 20px 5px;
+	display: flex;
+	justify-content: space-between;
+	border: solid rgba(151, 151, 151, 0.151) 2px;
+	text-align: center;
+}
+.template-carre-p-1 {
+	font-family: "League Spartan";
+	opacity: 0.5;
+	font-size: 8px;
+	font-weight: 700;
+}
+.template-carre-p-2 {
+	font-size: 15px;
+}
+.a-1 {
+	grid-area: a;
+}
+.a-2 {
+	grid-area: b;
+}
+.a-3 {
+	grid-area: c;
+}
+.a-4 {
+	grid-area: d;
+}
+@media screen and (min-width: 768px) and (max-width: 1440px) {
+	header {
+		align-items: center;
+	}
+	.info {
+		align-items: start;
+		align-self: start;
+		text-align: start;
+		width: 40%;
+		gap: 20px;
+	}
+	.stats {
+		grid-template-areas: "a b c d";
+	}
+	.template-carre {
+		flex-direction: column;
+	}
+	.planet-group {
+		border-top: 0px;
+	}
+}
+@media screen and (min-width: 1440px) {
+	header {
+		flex-direction: row;
+		justify-content: space-between;
+		border-bottom: solid rgba(151, 151, 151, 0.151) 2px;
+		line-height: 75px;
+	}
+	h2 {
+		margin-left: 30px;
+		padding: 0px;
+	}
+	.planet-group {
+		width: max-content;
+		justify-content: end;
+		border: 0px;
+		margin-right: 30px;
+	}
+	.img-text {
+		display: flex;
+		justify-content: center;
+		padding: 50px 0px;
+	}
+	.saturn-img {
+		width: 30%;
+	}
+	.info {
+		width: 20%;
+	}
+	.stats {
+		grid-template-areas: "a b c d";
+	}
+	.template-carre {
+		flex-direction: column;
+	}
+}
